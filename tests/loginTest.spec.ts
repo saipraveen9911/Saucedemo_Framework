@@ -10,6 +10,7 @@ test.beforeEach(async ({ page }) => {
 test.describe(() => {
   test("Login with valid data @smoke", async ({ page }) => {
     const accessPage = new loginPage(page);
+    /*
     await setAllureMeta({
       epic: "SauceDemo",
       feature: "Authentication",
@@ -19,6 +20,7 @@ test.describe(() => {
       description:
         "Verifies that a standard user can log in with valid credentials and is redirected to the inventory page.",
     });
+    */
     await test.step("fill username", async () => {
       await accessPage.fillUsername("standard_user");
     });
