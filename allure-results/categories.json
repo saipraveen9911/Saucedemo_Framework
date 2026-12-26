@@ -1,1 +1,0 @@
-[{"name":"Product Defects","matchedStatuses":["failed"]},{"name":"Test Defects / Flaky","matchedStatuses":["broken"]},{"name":"Timeout Issues","messageRegex":".*Timeout.*","matchedStatuses":["failed","broken"]},{"name":"Pass","matchedStatuses":["passed"]}]
